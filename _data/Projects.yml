@@ -1,34 +1,27 @@
-subject: Projects
-listing-order: 6
-icon: "/assets.nosync/img/paintbrush.svg"
+subject: Selected Projects
+listing-order: 3
+icon: "/assets.nosync/img/globe.svg"
 contents:
+  - title: AI-Powered Onboarding Assistant
+    description:
+      - "Designed a knowledge-based AI agent to support employee onboarding and reduce repetitive queries."
+      - "Gathered user requirements, tested the agent with new hires and refined it based on feedback."
+      - "<strong>Skills:</strong> Microsoft Copilot, user research, prompt engineering & AI evaluation."
 
-  - title: "Animation of immune checkpoint inhibitors"
-    description: |
-      <div style="display:flex; gap:20px; flex-wrap:wrap;">
-        <video style="flex:1; min-width:300px; width:100%; height:auto;" controls>
-          <source src="https://justalilibit.github.io/assets.nosync/vid/ici_untreated_web.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-        <video style="flex:1; min-width:300px; width:100%; height:auto;" controls>
-          <source src="https://justalilibit.github.io/assets.nosync/vid/ici_Tcell_web.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
+  - title: AI-Assisted Scientific Literature Retrieval
+    description:
+      - "Developed and evaluated an AI solution for scientific reference retrieval, assessing hallucinations, retrieval accuracy and human correction time."
+      - "Achieved estimated time savings of 30 minutes per applicable task."
+      - "<strong>Skills:</strong> AI benchmarking, human-in-the-loop validation & workflow optimisation."
 
-  - title: "Graphic Design Projects"
-    description: 
-      - "**PRBB Sustainability Group Logo** (left)"
-      - "**Design Committee for <a href='https://www.iscb.org/scs2024/home' target='_blank'>Student Council Symposium 2024 (SCS)</a>** (center and right): Designing the poster, social media posts and merch for the 20th SCS meeting 2024 in Montreal, Canada."
-    gallery:
-      - full: "https://justalilibit.github.io/assets.nosync/img/Sus_logo.jpg"
-        alt: "PRBB Sustainability Group Logo"
-        natural: true
-      - full: "https://justalilibit.github.io/assets.nosync/img/iscb_poster_ig1.png"
-        alt: "SCS 2024 social media poster"
-        natural: true
-      - full: "https://justalilibit.github.io/assets.nosync/img/iscb_poster_ig2.jpg"
-        alt: "SCS 2024 conference poster"
-        natural: true
-  # - title: "Title Page for the PhD Thesisof a friend"
-  #   image: '<img src="https://justalilibit.github.io/assets.nosync/img/Jesus_Thesis.png" alt="HER2" style="width:300px;height:auto;">'
+  - title: Predicting Cancer Immunotherapy Response
+    description:
+      - "Integrated clinical and multi-omics data from 707 patients across six independent cohorts."
+      - "Co-developed predictive models and validated them using an independent phase III clinical trial cohort."
+      - "<strong>Skills:</strong> Machine learning, clinical data science & precision oncology. <a href='https://doi.org/10.1038/s41467-025-56462-0' target='_blank'>View publication.</a>"
+
+  - title: Reproducible Multi-Omics Pipelines
+    description:
+      - "Independently developed and optimised genomic and transcriptomic pipelines for over 1,000 sequencing files."
+      - "Documented reusable workflows subsequently adopted by laboratory colleagues."
+      - "<strong>Skills:</strong> R, Python, Bash, Slurm & GitHub."

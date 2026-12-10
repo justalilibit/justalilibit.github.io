@@ -1,5 +1,5 @@
 subject: Skills
-listing-order: 3
+listing-order: 4
 icon: "/assets.nosync/img/screwdriver-wrench.svg"
 contents:
   - title: Scientific & Clinical Skills
@@ -140,3 +140,8 @@ contents:
           <span class="icon-label">Inkscape</span>
         </div>
       </div>
+
+  - title: "German (*Native*): <span style='color: goldenrod; margin: auto 8px; font-family: cursive;'>●●●●●</span>"
+  - title: "English (C1): <span style='color: indianred; margin: auto 8px; font-family: cursive;'>●●●●○</span>"
+  - title: "Spanish (C1): <span style='color: cornflowerblue; margin: auto 8px; font-family: cursive;'>●●●●○</span>"
+  - title: "French (B1): <span style='color: darkseagreen3; margin: auto 8px; font-family: cursive;'>●●○○○</span>"
