@@ -2,19 +2,34 @@ subject: Skills
 listing-order: 3
 icon: "/assets.nosync/img/screwdriver-wrench.svg"
 contents:
-  - title: Scientific Skills
-    description: 
-      - Integrative multi-omics analysis (genomics, transcriptomics, single-cell, immunopeptidomics)
-      - Clinical and molecular data interpretation
-      - Research data management, governance & FAIR data practices
-      - Open science & reproducibility in biomedical research
-      - Content & Data management on platforms as Veeva Vault
+  - title: Scientific & Clinical Skills
+    description:
+      - Clinical trial data & scientific evidence interpretation
+      - Medical & scientific review (MLR)
+      - Oncology, immunotherapy & precision medicine
+      - Biomarker discovery & patient stratification
+      - Integrative multi-omics analysis (genomics, transcriptomics, proteomics, immunopeptidomics)
+      - Clinical data harmonisation & quality assessment
+      - Open science & reproducibility in biomedical research (FAIR data principles)
+
+  - title: Artificial Intelligence
+    description:
+      - AI agent development & configuration
+      - Prompt engineering & knowledge grounding
+      - AI output validation & quantitative performance evaluation
+      - Human-in-the-loop AI workflows
+      - AI implementation & adoption
+      - User testing & iterative optimisation
+      - Microsoft 365 Copilot Agent Builder & Veeva Falcon MLR
 
   - title: Data and Tech
     description: 
-      - Biostatistics & machine learning for biological data
-      - Pipeline optimization (APIs, cluster computing, version control)
-      - Database design, curation & integration
+      - Biostatistics, survival analysis & predictive modelling
+      - Machine learning for biomedical data
+      - Pipeline development (APIs, cluster computing, version control)
+      - Data preprocessing, harmonisation & integration
+      - High-performance computing & version control
+      - Data visualisation & statistical reporting
 
     images: |
 
@@ -57,8 +72,8 @@ contents:
 
         <!-- Veeva -->
         <div class="icon-container">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/veevalidate/veevalidate-original.svg" alt="Veeva">
-          <span class="icon-label">Veeva Vault</span>
+          <img src="https://justalilibit.github.io/assets.nosync/img/veeva.svg" alt="Veeva">
+          <span class="icon-label">Veeva</span>
         </div>
 
         <!-- MySQL -->
@@ -68,19 +83,30 @@ contents:
         </div>
       </div>
 
-  - title: Project Management
-    description: 
-      - Solution-oriented mindset
+  - title: Stakeholder & Customer Management
+    description:
+      - Stakeholder relationship management
+      - User needs assessment & requirements gathering
+      - Customer satisfaction & scientific service delivery
+      - Stakeholder onboarding & training
       - Cross-functional collaboration
-      - Mentoring & team leadership
-      - Efficient time and resource management
+
+  - title: Project Management
+    description:
+      - Project planning & milestone tracking
+      - Task delegation & team coordination
+      - Mentoring & professional development
+      - Process improvement & workflow standardisation
+      - Agile project management fundamentals
 
   - title: Communication & Writing
     description: 
-      - Scientific Writing and Storytelling
-      - Medical & Technical Review
-      - Illustration & Animation Software
-      - Social Media Management
+      - Scientific writing & storytelling
+      - Public speaking & scientific presentations
+      - Communication with expert & non-expert audiences
+      - Scientific illustration, animation & educational content creation
+      - Social media content creation
+
     
     image: |
       <div class="icons-section">
