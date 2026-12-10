@@ -1,9 +1,10 @@
-subject: Beyond Science
+subject: Beyond the Lab
 listing-order: 9
 icon: "/assets.nosync/img/paintbrush.svg"
 contents:
-  - title: "Animation of immune checkpoint inhibitors"
+  - title: Science in Motion
     description: |
+      <p>I enjoy bringing complex biological processes to life through visual storytelling. These short animations illustrate the mechanisms behind immune checkpoint inhibition.</p>
       <div style="display:flex; gap:20px; flex-wrap:wrap;">
         <video style="flex:1; min-width:300px; width:100%; height:auto;" controls>
           <source src="https://justalilibit.github.io/assets.nosync/vid/ici_untreated_web.mp4" type="video/mp4">
@@ -15,10 +16,11 @@ contents:
         </video>
       </div>
 
-  - title: "Graphic Design Projects"
-    description: 
-      - "**PRBB Sustainability Group Logo** (left)"
-      - "**Design Committee for <a href='https://www.iscb.org/scs2024/home' target='_blank'>Student Council Symposium 2024 (SCS)</a>** (center and right): Designing the poster, social media posts and merch for the 20th SCS meeting 2024 in Montreal, Canada."
+  - title: Graphic Design
+    description:
+      - "Combining my scientific background with my passion for visual communication."
+      - "<strong>PRBB Sustainability Group:</strong> Logo design."
+      - "<strong><a href='https://www.iscb.org/scs2024/home' target='_blank'>ISCB Student Council Symposium 2024:</a></strong> Conference posters, social media content and merchandise design for the 20th symposium in Montreal, Canada."
     gallery:
       - full: "https://justalilibit.github.io/assets.nosync/img/Sus_logo.jpg"
         alt: "PRBB Sustainability Group Logo"
@@ -32,7 +34,9 @@ contents:
   # - title: "Title Page for the PhD Thesisof a friend"
   #   image: '<img src="https://justalilibit.github.io/assets.nosync/img/Jesus_Thesis.png" alt="HER2" style="width:300px;height:auto;">'
 
-  - title: "In my free time, you'll find me outdoors, chasing a bit of adrenaline and balance from Barcelona's city buzz."
+  - title: The Great Outdoors
+    description:
+      - "Outside work, you'll usually find me climbing, hiking, skiing or chasing a little adrenaline away from Barcelona's city buzz."
     gallery:
       - full: "https://justalilibit.github.io/assets.nosync/img/chorro.jpg"
         alt: "Multi-pitch in El Chorro, Malaga"
@@ -45,7 +49,9 @@ contents:
       # - full: "https://justalilibit.github.io/assets.nosync/img/sail.jpeg"
       #   alt: "Catamaran Baltic Sea"
 
-  - title: "I probably have to manyy hobbies, but crafting and painting to express myself are always part of my life."
+  - title: Made by Hand
+    description:
+      - "I probably have too many hobbies, but painting, sewing, woodworking and crafting are always part of my life. When I have a particular idea in mind, I love figuring out how to make it myself."
     gallery:
         - full: "https://justalilibit.github.io/assets.nosync/img/Boat_aquarell.jpeg"
           alt: "Boat watercolor"
