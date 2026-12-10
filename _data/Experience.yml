@@ -1,32 +1,38 @@
 subject: Experiences
-listing-order: 1
+listing-order: 2
 icon: "/assets.nosync/img/briefcase.svg"
 contents:
-  - title: Scientific Reviewer
+  - title: Technical Reviewer & German Market Lead
     role:  Medical Writer I, Syneos Health on behalf of Boehringer Ingelheim, Barcelona
     description:
-      - "Therapeutic areas: oncology, respiratory and inflammation, cardio-reno-metabolic, eye health."
-      - "With great attention to detail, I review medical and promotional materials ensure they are accurate, and aligned with current research and clinical guidelines."
-      - "After three months I was asked to train new team members, and after six I became Lead of the German market within the Technical Review squad."
-      - "I am actively involved in rolling out AI applications that support the team's daily work."
-      - "I work closely with Medical, Regulatory and Marketing colleagues to ensure materials that are both scientifically sound and usable, and I manage content in Veeva Vault."
+      - "Evaluate the scientific accuracy of medical and promotional materials against clinical publications, trial protocols, study reports, safety data and therapeutic guidelines."
+      - "Act as the primary point of contact for approximately 30 German-market stakeholders, coordinating scientific service delivery."
+      - "Support the pilot implementation of a new platform AI, evaluating AI-generated scientific reviews for accuracy, completeness, relevance and usability."
+      - "Developed two Copilot agents adopted by approximately 20 colleagues, with estimated time savings of 30 minutes per applicable task."
+      - "Conduct user needs assessments, agent testing and iterative improvements based on quantitative evaluation and user feedback."
+      - "Coordinate task allocation across a distributed team and have trained 12 colleagues in scientific review workflows and digital tools."
+      - "Support end-to-end medical, legal and regulatory review processes through collaboration with content owners, agencies and scientific reviewers."
     date: Since Jan 2026
 
-  - title: Biomedcial Data Scientist
+  - title: Biomedical Data Science in Oncology
     role:  PhD Researcher at <a href="https://albagroup.upf.edu/" target="_blank">M. Mar Albà's</a> Evolutionary Genomics Group, Hospital del Mar Research Institute, Barcelona
     description:
-      - "My research focussed on response to immunotherapy in bladder cancer, integrating clinical and multi-omics data for biomarker discovery."
-      - "I <strong>coordinated three projects</strong>, balancing data generation and analysis, publication, and presentations ensuring deadlines were met."
-      - "Handled seven big datasets, ensured data harmonization and quality control, and generated robust evidence."
-      - "I showed strong team leading abilities by mentoring two junior scientists, both pursuing a PhD in Bioinformatics now."
-      - "I have proven strong scientific writing skills gained from conducting three manuscripts, resulting in two-first author publications in Nature Communication and Scientific Reports and a preprint in Oncogenes."
-      - "Presenting my results at five international conference and seven public events (in English & Spanish) proves my ability to shape data into engaging stories."
+      - "Investigated biomarkers of immunotherapy response in advanced bladder cancer, integrating clinical, genomic and transcriptomic data to support patient stratification and precision oncology."
+      - "Harmonised clinical and multi-omics data from <strong>707 patients across six independent cohorts</strong> and co-developed predictive models validated on 123 patients from an independent phase III clinical trial."
+      - "Independently developed and optimised reproducible genomic and transcriptomic pipelines, processing over 1,000 sequencing files within a shared high-performance computing environment."
+      - "Conducted large-scale pan-cancer analyses integrating genomic, proteomic and peptidomic data."
+      - "Coordinated three research projects from data collection and analysis to manuscript preparation, using milestone-based planning and regular progress reviews."
+      - "Collaborated with oncologists, computational scientists and experimental biologists to translate analytical findings into clinically relevant insights."
+      - "Mentored two junior researchers in computational analysis and biomedical science, both of whom subsequently pursued PhDs in Bioinformatics."
+      - "Published first- and joint-first-author research in Nature Communications and Scientific Reports, alongside a first-author preprint on cancer-associated stop-loss mutations."
+      - "Communicated research through five scientific talks, six poster presentations and seven public science communication events in English and Spanish."
     date: Nov. 2021 - Aug. 2025
 
-  - title: Proactive Learner and Adaptable Researcher
+  - title: Visiting Researcher in Computational Immunogenomics
     role: "Visiting Researcher in the <a href=\"https://vhio.net/pf/computational-immunogenomics-group/\" target=\"_blank\">Computational Immunogenomics</a> and <a href=\"https://vhio.net/pf/cancer-computational-biology-group/\" target=\"_blank\">Cancer Computational Biology</a> Group at Vall d'Hebron Oncology Institute (VHIO), Barcelona"
     description: 
-      - "Coming from an evolutionary biology lab, I quickly learned mathematical survival data analysis and immunopeptidomics techniques resulting in the successful realization of experiments in a concentrated 4-week period."
+      - "Expanded my expertise in computational survival analysis and immunopeptidomics during an intensive four-week research placement."
+      - "Applied newly acquired methodologies to ongoing oncology research, bridging evolutionary genomics and computational immunology."
     date: July 2024
 
   # - title: "Evolutionary Genomics Group, Hospital del Mar Research Institute, Barcelona"
@@ -35,32 +41,35 @@ contents:
   #     - For my master thesis in Bioinformatic and in preparation for my PhD, I joined <a href="https://albagroup.upf.edu/" target="_blank">M. Mar Albà's group</a> to learn about genomic research on biomarkers in immunotherapy.
   #   date: Sep. 2021 - Nov. 2022
 
-  - title: Global Scientific Communication & Design Enthusiast
+  - title: Scientific Communication & Design Enthusiast
     role: Design Committee Member of the iSCB Student Council
     description:
-      - "Promoted the 20th Student Council Symposium 2024 among early-career scientist."
-      - 'Executed a 7-month promotional campaign by designing a cohesive suite of materials, including: 28 social media posts with an estimated reach of >1000 followers (targeting Instagram, Twitter/X, LinkedIn), and printed handouts for local schools and universities. <a href="https://www.instagram.com/iscb_scs/" target="_blank">Check out our Instgram channel!</a>'
-      - "Coordinated with international team members across different time zones, I ensure timely delivery of the design assets."
-    date: Jan. -  Jul. 2024
+      - "Promoted the 20th Student Council Symposium among early-career scientists through a seven-month digital communication campaign."
+      - 'Designed 28 social media posts, promotional materials and printed handouts, reaching an estimated audience of over 1,000 followers across social media platforms. <a href="https://www.instagram.com/iscb_scs/" target="_blank">Explore our Instagram channel.</a>'
+      - "Collaborated with an international team to coordinate the timely delivery of design assets and promote speakers, scientific activities and networking opportunities."
+    date: Jan. -  Aug. 2024
 
-  - title: Strategic Thinker and Cross-Functional Teamplayer
+  - title: Public Health Researcher
     role: Internship (M.Sc.) at Urban Planning and Environmental Health Department, ISGlobal, Barcelona
     description: 
-      - Applied statistical programming using Python, bash and R on epidemiological data to analyze prenatal greenspace exposure and child health, employing causal inference methods to control for complex socio-economic and cultural confounding factors.
-      - Authored, revised, and managed the submission process for a first-author manuscript, resulting in a peer-reviewed publication.
-      - Cooperated as a key member of a multi-disciplinary team (involving members from Iran and 5 European countries) to conduct a comprehensive literature review.
+      - "Applied statistical programming and epidemiological methods to investigate associations between prenatal greenspace exposure and child health, accounting for socioeconomic and environmental confounding factors."
+      - "Conducted data cleaning, statistical analysis, visualisation and interpretation of observational health data."
+      - "Prepared and revised a first-author manuscript published in Environment International."
+      - "Contributed to a systematic literature review through evidence screening and analysis of six studies, collaborating with an international, multidisciplinary research team."
     date: Sep. 2019 - Feb. 2020
 
-  - title: Comprehensive Biomedical Scientist (B.Sc.)
+  - title: 	Biomedical Sciences Research Intern (B.Sc.)
     role: B.Sc. in Biomed and internship at Cell Biology, Philipps Universität, Marburg
     description: 
-      - "I built a <strong>wide scientific foundation</strong> covering core disciplines including Biochemistry, Physiology, Genetics, Pathology, and Pharmacology."
-      - "During an internship at Prof. Ralf Jacob's group, I applied this knowledge by successuflly conducting a wide spectrum of wet lab and microscopy techniques resulting in the successful realization of experiments in less than 6 months."
+      - "Developed a broad biomedical foundation spanning biochemistry, physiology, genetics, pathology and pharmacology."
+      - "Conducted experimental cell biology research in Prof. Ralf Jacob's group, applying live-cell and fluorescence microscopy to investigate microtubules and cell motility."
     date: Jan. 2018 - Jul. 2018
     
 
   - title: "Courses"
     description: 
+      - "<strong>Introduction to Clinical Trials and ICH Guidelines</strong> - Internal pharmaceutical training"
+      - "<strong>Agile Project Management Fundamentals</strong> by HP"
       - "<strong>Scientific Communication</strong> by Scienseed, May 2023"
       - "<strong>Open Science</strong> by SIRIS Academy, May 2023"
       - "<strong>Advanced Course on Immunity and Cancer Immunotherapy</strong> by Institut Curie, Jun 2022"

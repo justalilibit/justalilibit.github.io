@@ -1,0 +1,8 @@
+subject: About
+listing-order: 1
+icon: "/assets.nosync/img/trophy.svg"
+contents:
+  - title: About Me
+    description: "I am a biomedical scientist with a PhD in Bioinformatics and experience spanning clinical research, pharmaceutical scientific review and applied AI.
+      My background combines seven years of biomedical data analysis with hands-on experience implementing and evaluating AI-powered solutions in a pharmaceutical environment. As German-market lead at Syneos Health, I coordinate scientific service delivery, support stakeholders and contribute to the adoption of AI-driven medical review tools.
+      I am particularly interested in translating complex scientific and technical knowledge into practical, user-centred solutions that improve healthcare and clinical research."
